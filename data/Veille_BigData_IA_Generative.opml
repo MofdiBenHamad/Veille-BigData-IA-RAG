@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>Feeds of Benhamad Mofdi from Inoreader [https://www.inoreader.com]</title>
+  </head>
+  <body>
+    <outline text="Le Monde Informatique – Infrastructure &amp; Cloud" title="Le Monde Informatique – Infrastructure &amp; Cloud" type="rss" xmlUrl="https://www.lemondeinformatique.fr/flux/infrastructure-cloud.xml?utm_source=chatgpt.com" htmlUrl="https://www.lemondeinformatique.fr/infrastructure-cloud"/>
+    <outline text="Google Alerts – Big Data &amp; IA Générative" title="Google Alerts – Big Data &amp; IA Générative" type="rss" xmlUrl="https://www.google.com/alerts/feeds/13938335136538956391/4795061488366715295" htmlUrl="https://www.google.com/alerts/feeds/13938335136538956391/4795061488366715295"/>
+    <outline text="Axe 3 - MLOps et Infrastructure" title="Axe 3 - MLOps et Infrastructure">
+      <outline text="Le Monde Informatique – Infrastructure &amp; Cloud" title="Le Monde Informatique – Infrastructure &amp; Cloud" type="rss" xmlUrl="https://www.lemondeinformatique.fr/flux/infrastructure-cloud.xml" htmlUrl="https://www.lemondeinformatique.fr/infrastructure-cloud"/>
+      <outline text="Data Engineering Weekly" title="Data Engineering Weekly" type="rss" xmlUrl="https://www.dataengineeringweekly.com/feed?utm_source=chatgpt.com" htmlUrl="https://www.dataengineeringweekly.com/"/>
+      <outline text="cs.LG updates on arXiv.org" title="cs.LG updates on arXiv.org" type="rss" xmlUrl="https://rss.arxiv.org/rss/cs.LG?utm_source=chatgpt.com" htmlUrl="http://rss.arxiv.org/rss/cs.LG"/>
+      <outline text="Artificial intelligence – MIT Technology Review" title="Artificial intelligence – MIT Technology Review" type="rss" xmlUrl="https://www.technologyreview.com/topic/artificial-intelligence/feed?utm_source=chatgpt.com" htmlUrl="https://www.technologyreview.com/"/>
+    </outline>
+    <outline text="Axe 2 - Big Data" title="Axe 2 - Big Data">
+      <outline text="Le Monde Informatique – Données &amp; IA" title="Le Monde Informatique – Données &amp; IA" type="rss" xmlUrl="https://www.lemondeinformatique.fr/flux/donnees-ia.xml?utm_source=chatgpt.com" htmlUrl="https://www.lemondeinformatique.fr/donnees-ia"/>
+      <outline text="Towards Data Science" title="Towards Data Science" type="rss" xmlUrl="https://towardsdatascience.com/feed/?utm_source=chatgpt.com" htmlUrl="https://towardsdatascience.com/"/>
+      <outline text="KDnuggets" title="KDnuggets" type="rss" xmlUrl="https://www.kdnuggets.com/feed?utm_source=chatgpt.com" htmlUrl="https://www.kdnuggets.com/"/>
+      <outline text="LEBIGDATA.FR" title="LEBIGDATA.FR" type="rss" xmlUrl="https://www.lebigdata.fr/feed?utm_source=chatgpt.com" htmlUrl="https://www.lebigdata.fr/"/>
+    </outline>
+    <outline text="Axe 1 - IA Générative" title="Axe 1 - IA Générative">
+      <outline text="ActuIA" title="ActuIA" type="rss" xmlUrl="https://www.actuia.com/feed/?utm_source=chatgpt.com" htmlUrl="https://www.actuia.com/feed"/>
+      <outline text="Google DeepMind News" title="Google DeepMind News" type="rss" xmlUrl="https://deepmind.google/blog/feed" htmlUrl="https://deepmind.google/blog/"/>
+      <outline text="OpenAI News" title="OpenAI News" type="rss" xmlUrl="https://openai.com/news/rss.xml?utm_source=chatgpt.com" htmlUrl="https://openai.com/news"/>
+      <outline text="Hugging Face - Blog" title="Hugging Face - Blog" type="rss" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/blog"/>
+    </outline>
+  </body>
+</opml>

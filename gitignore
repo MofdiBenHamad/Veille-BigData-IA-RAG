@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets et configurations locales
+.env
+.env.*
+!.env.example
+
+# Modèles IA volumineux
+*.gguf
+models/
+
+# Fichiers temporaires
+*.log
+.DS_Store
+Thumbs.db
